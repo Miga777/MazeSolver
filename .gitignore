@@ -1,0 +1,16 @@
+build*/
+cmake-build-*/
+.qtcreator/
+*.user
+*.user.*
+CMakeFiles/
+CMakeCache.txt
+*.exe
+*.obj
+*.o
+*.dll
+*.doc
+*.docx
+*.zip
+.vscode/
+.DS_Store
